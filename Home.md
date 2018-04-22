@@ -1,1 +1,1 @@
-Welcome to the MONGO-LIFE-API wiki!
+LETS TALK JS!
